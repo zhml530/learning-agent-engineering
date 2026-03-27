@@ -1,6 +1,4 @@
-# Accelerated Learning Guide
-
-## Harness Engineering in an Agent‑First Software World
+# Harness Engineering in an Agent‑First Software World
 
 ---
 

@@ -1,6 +1,6 @@
-# Accelerated Learning Guide
 
-## Effective Harnesses for Long‑Running AI Agents
+
+# Effective Harnesses for Long‑Running AI Agents
 
 ---
 
